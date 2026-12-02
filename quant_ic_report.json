@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:31:30.102685+00:00",
+  "generated_at": "2026-12-02T11:22:49.802191+00:00",
   "formula_version": "3.0-beta-neutral",
   "horizon_days": 21,
   "basis": "next_open \u2192 close on/after entry + horizon calendar days (A1)",
@@ -34,13 +34,13 @@
     }
   },
   "provisional_dates": [
-    "2026-10-30",
     "2026-11-03",
-    "2026-11-04"
+    "2026-11-04",
+    "2026-11-09"
   ],
   "all_dates_descriptive": {
-    "n_dates": 39,
-    "mean_ic": -0.0675,
+    "n_dates": 40,
+    "mean_ic": -0.0723,
     "note": "Consecutive dates share most of their 21-day window \u2014 descriptive only, never a significance input."
   },
   "gate_1a": {
@@ -495,38 +495,50 @@
     {
       "date": "2026-10-30",
       "n": 98,
-      "ic": 0.066,
-      "ic_sector_neutral": 0.227,
+      "ic": 0.067,
+      "ic_sector_neutral": 0.2278,
       "exit_date": "2026-11-23",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
-      "provisional": true,
-      "computed_at": "2026-12-01T02:31:30.084456+00:00"
+      "provisional": false,
+      "computed_at": "2026-12-02T11:22:49.785153+00:00"
     },
     {
       "date": "2026-11-03",
       "n": 98,
-      "ic": 0.0139,
-      "ic_sector_neutral": 0.094,
+      "ic": 0.0144,
+      "ic_sector_neutral": 0.0928,
       "exit_date": "2026-11-25",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
       "provisional": true,
-      "computed_at": "2026-12-01T02:31:30.085824+00:00"
+      "computed_at": "2026-12-02T11:22:49.786912+00:00"
     },
     {
       "date": "2026-11-04",
       "n": 98,
-      "ic": -0.1787,
-      "ic_sector_neutral": -0.0125,
+      "ic": -0.1775,
+      "ic_sector_neutral": -0.0102,
       "exit_date": "2026-11-27",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
       "provisional": true,
-      "computed_at": "2026-12-01T02:31:30.087172+00:00"
+      "computed_at": "2026-12-02T11:22:49.788187+00:00"
+    },
+    {
+      "date": "2026-11-09",
+      "n": 98,
+      "ic": -0.2603,
+      "ic_sector_neutral": -0.1051,
+      "exit_date": "2026-12-01",
+      "population_key": "5a4e24dbd737",
+      "formula_version": "3.0-beta-neutral",
+      "horizon_days": 21,
+      "provisional": true,
+      "computed_at": "2026-12-02T11:22:49.789460+00:00"
     }
   ],
   "caveats": [
