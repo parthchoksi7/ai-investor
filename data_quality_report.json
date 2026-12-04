@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-03",
-  "data_date": "2026-12-03",
-  "generated_at": "2026-12-03T15:42:02.644333+00:00",
+  "date": "2026-12-04",
+  "data_date": "2026-12-04",
+  "generated_at": "2026-12-04T21:24:14.773566+00:00",
   "status": "OK",
   "data_quality_score": 100,
   "strategy_shift_ok": true,
-  "expected_universe": 180,
-  "fetched_universe": 176,
+  "expected_universe": 165,
+  "fetched_universe": 163,
   "metrics": {
     "universe_fetched_pct": {
-      "value": 97.8,
+      "value": 98.8,
       "status": "OK",
       "degraded_below": 95.0,
       "abort_below": 80.0
@@ -21,7 +21,7 @@
       "abort_below": 22
     },
     "fundamental_coverage_pct": {
-      "value": 97.8,
+      "value": 98.8,
       "status": "OK",
       "degraded_below": 80.0,
       "abort_below": null
@@ -50,36 +50,36 @@
   },
   "breaches": [],
   "cik_map_ok": true,
-  "price_outlier_count": 3,
-  "hash": "f4786d245821df84",
+  "price_outlier_count": 2,
+  "hash": "add416083c2b62d6",
   "event_digest": {
     "chunks": 4,
     "chunks_ok": 4,
     "parse_success_rate": 1.0,
-    "raw_events": 17,
+    "raw_events": 15,
     "capped": false,
     "chunks_available": 4,
     "max_chunks": 15,
-    "as_of": "2026-12-03",
+    "as_of": "2026-12-04",
     "events_written": 14,
     "events_deduped": 0,
     "llm_usage": {
       "by_model": {
         "claude-haiku-4-5-20251001": {
           "n_calls": 4,
-          "input_tokens": 12535,
-          "output_tokens": 1247,
+          "input_tokens": 12624,
+          "output_tokens": 1114,
           "cache_read_tokens": 0,
           "cache_creation_tokens": 0,
-          "est_cost_usd": 0.0188
+          "est_cost_usd": 0.0182
         }
       },
-      "est_cost_usd": 0.0188,
+      "est_cost_usd": 0.0182,
       "unpriced_models": [],
       "scope": "event_digest (GH plane, metered key) \u2014 THIS run; ~2 runs/weekday",
       "basis": "API list price (subscription OAuth runs are not metered per token)",
-      "cost_pct_aum_per_run": 0.0037,
-      "cost_pct_aum_annualized": 1.88,
+      "cost_pct_aum_per_run": 0.0036,
+      "cost_pct_aum_annualized": 1.82,
       "runs_per_year_assumed": 504
     }
   }
