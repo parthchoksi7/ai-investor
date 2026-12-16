@@ -1,15 +1,15 @@
 {
   "date": "2026-12-16",
   "data_date": "2026-12-16",
-  "generated_at": "2026-12-16T06:32:41.130084+00:00",
+  "generated_at": "2026-12-16T21:18:41.946640+00:00",
   "status": "DEGRADED",
   "data_quality_score": 85,
   "strategy_shift_ok": true,
-  "expected_universe": 180,
-  "fetched_universe": 176,
+  "expected_universe": 165,
+  "fetched_universe": 163,
   "metrics": {
     "universe_fetched_pct": {
-      "value": 97.8,
+      "value": 98.8,
       "status": "OK",
       "degraded_below": 95.0,
       "abort_below": 80.0
@@ -21,13 +21,13 @@
       "abort_below": 22
     },
     "fundamental_coverage_pct": {
-      "value": 97.8,
+      "value": 97.6,
       "status": "OK",
       "degraded_below": 80.0,
       "abort_below": null
     },
     "nan_inf_count": {
-      "value": 60,
+      "value": 42,
       "status": "DEGRADED",
       "degraded_below": null,
       "abort_below": null
@@ -41,7 +41,7 @@
       "note": ""
     },
     "valuation_coverage_pct": {
-      "value": 100.0,
+      "value": 98.8,
       "status": "OK",
       "degraded_below": null,
       "abort_below": null,
@@ -49,11 +49,11 @@
     }
   },
   "breaches": [
-    "nan_inf_count DEGRADED: 60 non-finite numeric value(s)"
+    "nan_inf_count DEGRADED: 42 non-finite numeric value(s)"
   ],
   "cik_map_ok": true,
-  "price_outlier_count": 3,
-  "hash": "60426467cfa713db",
+  "price_outlier_count": 2,
+  "hash": "fdcd47e0e0b38666",
   "event_digest": {
     "chunks": 4,
     "chunks_ok": 4,
@@ -63,25 +63,25 @@
     "chunks_available": 4,
     "max_chunks": 15,
     "as_of": "2026-12-16",
-    "events_written": 9,
+    "events_written": 12,
     "events_deduped": 0,
     "llm_usage": {
       "by_model": {
         "claude-haiku-4-5-20251001": {
           "n_calls": 4,
-          "input_tokens": 13910,
-          "output_tokens": 889,
+          "input_tokens": 12596,
+          "output_tokens": 967,
           "cache_read_tokens": 0,
           "cache_creation_tokens": 0,
-          "est_cost_usd": 0.0184
+          "est_cost_usd": 0.0174
         }
       },
-      "est_cost_usd": 0.0184,
+      "est_cost_usd": 0.0174,
       "unpriced_models": [],
       "scope": "event_digest (GH plane, metered key) \u2014 THIS run; ~2 runs/weekday",
       "basis": "API list price (subscription OAuth runs are not metered per token)",
-      "cost_pct_aum_per_run": 0.0037,
-      "cost_pct_aum_annualized": 1.84,
+      "cost_pct_aum_per_run": 0.0035,
+      "cost_pct_aum_annualized": 1.74,
       "runs_per_year_assumed": 504
     }
   }
