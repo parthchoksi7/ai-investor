@@ -32,7 +32,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
     "significant_bh": false
   },
   "earnings.earnings_alpha_score@21d": {
@@ -50,7 +50,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.7102,
+    "p_value_bh": 0.7127,
     "significant_bh": false
   },
   "devils_advocate.overall_risk_score@21d": {
@@ -68,7 +68,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.3908,
+    "p_value_bh": 0.3846,
     "significant_bh": false
   },
   "position_review.hold_score@21d": {
@@ -86,7 +86,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.5549,
+    "p_value_bh": 0.4704,
     "significant_bh": false
   },
   "quant.composite_score@21d~2.0-quality-tilt": {
@@ -104,7 +104,7 @@
     "horizon_days": 21,
     "formula_version": "2.0-quality-tilt",
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
     "significant_bh": false
   },
   "event_present.flag@21d": {
@@ -122,7 +122,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.22,
+    "p_value_bh": 0.3,
     "significant_bh": false
   },
   "persist_mean.composite_7d_mean@21d": {
@@ -140,7 +140,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.903,
+    "p_value_bh": 0.8795,
     "significant_bh": false
   },
   "pm.expected_return@21d": {
@@ -158,7 +158,7 @@
     "horizon_days": 21,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.4605,
+    "p_value_bh": 0.4448,
     "significant_bh": false
   },
   "quant.composite_score@63d~unknown": {
@@ -176,25 +176,25 @@
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.3908,
+    "p_value_bh": 0.3846,
     "significant_bh": false
   },
   "research.confidence@63d": {
-    "n": 609,
-    "n_effective": 102,
+    "n": 611,
+    "n_effective": 104,
     "n_eff_approx": 10,
-    "ic": 0.001,
-    "ic_block": -0.057,
+    "ic": 0.002,
+    "ic_block": -0.058,
     "ic_shrunk": 0.001,
     "hit_rate": 0.512,
     "hit_rate_block": 0.51,
-    "ci_halfwidth": 0.194,
-    "p_value": 0.5665,
+    "ci_halfwidth": 0.192,
+    "p_value": 0.5576,
     "orientation": 1,
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.8632,
+    "p_value_bh": 0.8617,
     "significant_bh": false
   },
   "earnings.earnings_alpha_score@63d": {
@@ -212,25 +212,25 @@
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.3908,
+    "p_value_bh": 0.3846,
     "significant_bh": false
   },
   "devils_advocate.overall_risk_score@63d": {
-    "n": 572,
-    "n_effective": 100,
+    "n": 574,
+    "n_effective": 102,
     "n_eff_approx": 9,
-    "ic": -0.011,
-    "ic_block": -0.015,
-    "ic_shrunk": -0.01,
-    "hit_rate": 0.514,
-    "hit_rate_block": 0.5,
-    "ci_halfwidth": 0.196,
-    "p_value": 0.8816,
+    "ic": -0.01,
+    "ic_block": -0.005,
+    "ic_shrunk": -0.009,
+    "hit_rate": 0.512,
+    "hit_rate_block": 0.49,
+    "ci_halfwidth": 0.194,
+    "p_value": 0.9628,
     "orientation": -1,
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.992,
     "significant_bh": false
   },
   "position_review.hold_score@63d": {
@@ -248,7 +248,7 @@
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.8602,
+    "p_value_bh": 0.8617,
     "significant_bh": false
   },
   "quant.composite_score@21d~2.3-valuation-ttm": {
@@ -266,7 +266,7 @@
     "horizon_days": 21,
     "formula_version": "2.3-valuation-ttm",
     "is_primary": false,
-    "p_value_bh": 0.4605,
+    "p_value_bh": 0.4448,
     "significant_bh": false
   },
   "quant.composite_score@63d~2.0-quality-tilt": {
@@ -284,43 +284,43 @@
     "horizon_days": 63,
     "formula_version": "2.0-quality-tilt",
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
     "significant_bh": false
   },
   "event_present.flag@63d": {
-    "n": 2172,
-    "n_effective": 550,
-    "n_eff_approx": 34,
-    "ic": 0.037,
-    "ic_block": 0.094,
-    "ic_shrunk": 0.036,
-    "hit_rate": 0.522,
-    "hit_rate_block": 0.56,
-    "ci_halfwidth": 0.084,
-    "p_value": 0.0269,
+    "n": 2240,
+    "n_effective": 618,
+    "n_eff_approx": 36,
+    "ic": 0.019,
+    "ic_block": 0.054,
+    "ic_shrunk": 0.018,
+    "hit_rate": 0.514,
+    "hit_rate_block": 0.528,
+    "ci_halfwidth": 0.079,
+    "p_value": 0.181,
     "orientation": 1,
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.22,
+    "p_value_bh": 0.4704,
     "significant_bh": false
   },
   "persist_mean.composite_7d_mean@63d": {
-    "n": 2172,
-    "n_effective": 550,
-    "n_eff_approx": 34,
-    "ic": -0.056,
-    "ic_block": -0.05,
-    "ic_shrunk": -0.055,
-    "hit_rate": 0.493,
-    "hit_rate_block": 0.478,
-    "ci_halfwidth": 0.084,
-    "p_value": 0.2459,
+    "n": 2240,
+    "n_effective": 618,
+    "n_eff_approx": 36,
+    "ic": -0.065,
+    "ic_block": -0.085,
+    "ic_shrunk": -0.063,
+    "hit_rate": 0.491,
+    "hit_rate_block": 0.466,
+    "ci_halfwidth": 0.079,
+    "p_value": 0.0353,
     "orientation": 1,
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.5714,
+    "p_value_bh": 0.3,
     "significant_bh": false
   },
   "pm.expected_return@63d": {
@@ -338,7 +338,7 @@
     "horizon_days": 63,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.22,
+    "p_value_bh": 0.3,
     "significant_bh": false
   },
   "quant.composite_score@63d~2.3-valuation-ttm": {
@@ -356,7 +356,7 @@
     "horizon_days": 63,
     "formula_version": "2.3-valuation-ttm",
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
     "significant_bh": false
   },
   "quant.composite_score@21d": {
@@ -374,7 +374,7 @@
     "horizon_days": 21,
     "formula_version": "3.0-beta-neutral",
     "is_primary": true,
-    "p_value_bh": 0.22,
+    "p_value_bh": 0.3,
     "significant_bh": false
   },
   "quant.composite_score@126d~unknown": {
@@ -392,7 +392,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
     "significant_bh": false
   },
   "research.confidence@126d": {
@@ -410,7 +410,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
     "significant_bh": false
   },
   "earnings.earnings_alpha_score@126d": {
@@ -446,7 +446,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.8602,
+    "p_value_bh": 0.8617,
     "significant_bh": false
   },
   "position_review.hold_score@126d": {
@@ -464,7 +464,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.9484,
+    "p_value_bh": 0.9762,
     "significant_bh": false
   },
   "quant.composite_score@126d~2.0-quality-tilt": {
@@ -486,21 +486,21 @@
     "significant_bh": false
   },
   "quant.composite_score@63d": {
-    "n": 98,
-    "n_effective": 36,
+    "n": 100,
+    "n_effective": 37,
     "n_eff_approx": 2,
-    "ic": -0.282,
-    "ic_block": -0.213,
-    "ic_shrunk": -0.187,
-    "hit_rate": 0.388,
-    "hit_rate_block": 0.472,
-    "ci_halfwidth": 0.327,
-    "p_value": 0.2081,
+    "ic": -0.276,
+    "ic_block": -0.217,
+    "ic_shrunk": -0.184,
+    "hit_rate": 0.4,
+    "hit_rate_block": 0.459,
+    "ci_halfwidth": 0.322,
+    "p_value": 0.1937,
     "orientation": 1,
     "horizon_days": 63,
     "formula_version": "3.0-beta-neutral",
     "is_primary": false,
-    "p_value_bh": 0.5549,
+    "p_value_bh": 0.4704,
     "significant_bh": false
   },
   "event_present.flag@126d": {
@@ -518,7 +518,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.3908,
+    "p_value_bh": 0.3846,
     "significant_bh": false
   },
   "persist_mean.composite_7d_mean@126d": {
@@ -536,7 +536,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.5714,
+    "p_value_bh": 0.5667,
     "significant_bh": false
   },
   "pm.expected_return@126d": {
@@ -554,7 +554,7 @@
     "horizon_days": 126,
     "formula_version": null,
     "is_primary": false,
-    "p_value_bh": 0.8602,
+    "p_value_bh": 0.8617,
     "significant_bh": false
   },
   "quant.composite_score@126d~2.3-valuation-ttm": {
@@ -572,13 +572,49 @@
     "horizon_days": 126,
     "formula_version": "2.3-valuation-ttm",
     "is_primary": false,
-    "p_value_bh": 0.9439,
+    "p_value_bh": 0.9705,
+    "significant_bh": false
+  },
+  "quant.composite_score@189d~unknown": {
+    "n": 74,
+    "n_effective": 37,
+    "n_eff_approx": 1,
+    "ic": 0.134,
+    "ic_block": 0.273,
+    "ic_shrunk": 0.08,
+    "hit_rate": 0.446,
+    "hit_rate_block": 0.541,
+    "ci_halfwidth": 0.322,
+    "p_value": 0.1018,
+    "orientation": 1,
+    "horizon_days": 189,
+    "formula_version": null,
+    "is_primary": false,
+    "p_value_bh": 0.3846,
+    "significant_bh": false
+  },
+  "position_review.hold_score@189d": {
+    "n": 12,
+    "n_effective": 12,
+    "n_eff_approx": 1,
+    "ic": -0.153,
+    "ic_block": -0.153,
+    "ic_shrunk": -0.03,
+    "hit_rate": 0.5,
+    "hit_rate_block": 0.5,
+    "ci_halfwidth": 0.566,
+    "p_value": 0.6125,
+    "orientation": 1,
+    "horizon_days": 189,
+    "formula_version": null,
+    "is_primary": false,
+    "p_value_bh": 0.8795,
     "significant_bh": false
   },
   "_meta": {
     "primary_metric": "quant.composite_score@21d",
     "primary_horizon": 21,
-    "n_metrics": 32,
+    "n_metrics": 34,
     "bh_alpha": 0.05,
     "preregistration": "https://aspredicted.org/zm7a2p.pdf",
     "note": "Headline skill = the primary metric only; all others are BH-adjusted secondary. Read ic_block / p_value_bh on the effective (block-sampled) N, not the raw overlapping ic.",

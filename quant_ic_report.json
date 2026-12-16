@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T10:44:04.133806+00:00",
+  "generated_at": "2026-12-16T06:32:53.614022+00:00",
   "formula_version": "3.0-beta-neutral",
   "horizon_days": 21,
   "basis": "next_open \u2192 close on/after entry + horizon calendar days (A1)",
@@ -38,11 +38,12 @@
     "2026-11-16",
     "2026-11-17",
     "2026-11-19",
-    "2026-11-20"
+    "2026-11-20",
+    "2026-11-23"
   ],
   "all_dates_descriptive": {
-    "n_dates": 46,
-    "mean_ic": -0.0664,
+    "n_dates": 47,
+    "mean_ic": -0.0662,
     "note": "Consecutive dates share most of their 21-day window \u2014 descriptive only, never a significance input."
   },
   "gate_1a": {
@@ -569,50 +570,62 @@
     {
       "date": "2026-11-16",
       "n": 98,
-      "ic": -0.1111,
-      "ic_sector_neutral": -0.113,
+      "ic": -0.1117,
+      "ic_sector_neutral": -0.1153,
       "exit_date": "2026-12-08",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
       "provisional": true,
-      "computed_at": "2026-12-15T10:44:04.122022+00:00"
+      "computed_at": "2026-12-16T06:32:53.588277+00:00"
     },
     {
       "date": "2026-11-17",
       "n": 98,
-      "ic": -0.0568,
-      "ic_sector_neutral": -0.0759,
+      "ic": -0.0577,
+      "ic_sector_neutral": -0.0789,
       "exit_date": "2026-12-09",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
       "provisional": true,
-      "computed_at": "2026-12-15T10:44:04.122961+00:00"
+      "computed_at": "2026-12-16T06:32:53.591296+00:00"
     },
     {
       "date": "2026-11-19",
       "n": 98,
-      "ic": 0.1098,
-      "ic_sector_neutral": 0.0932,
+      "ic": 0.108,
+      "ic_sector_neutral": 0.0865,
       "exit_date": "2026-12-11",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
       "provisional": true,
-      "computed_at": "2026-12-15T10:44:04.123882+00:00"
+      "computed_at": "2026-12-16T06:32:53.593722+00:00"
     },
     {
       "date": "2026-11-20",
       "n": 98,
-      "ic": 0.0199,
-      "ic_sector_neutral": 0.0011,
+      "ic": 0.0187,
+      "ic_sector_neutral": -0.0006,
       "exit_date": "2026-12-14",
       "population_key": "5a4e24dbd737",
       "formula_version": "3.0-beta-neutral",
       "horizon_days": 21,
       "provisional": true,
-      "computed_at": "2026-12-15T10:44:04.124792+00:00"
+      "computed_at": "2026-12-16T06:32:53.595648+00:00"
+    },
+    {
+      "date": "2026-11-23",
+      "n": 91,
+      "ic": -0.0537,
+      "ic_sector_neutral": -0.0133,
+      "exit_date": "2026-12-15",
+      "population_key": "5a4e24dbd737",
+      "formula_version": "3.0-beta-neutral",
+      "horizon_days": 21,
+      "provisional": true,
+      "computed_at": "2026-12-16T06:32:53.597419+00:00"
     }
   ],
   "caveats": [
